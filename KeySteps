@@ -1,0 +1,26 @@
+1.FrontEnd of landing and other components
+2.Frontend Dashboard using react.
+3.MongoDb project create collection .
+4.connect mongodb database with backend.("By coping url of mongo and using it ").
+5.ThunderClient install and test the Restful APIs.("Postman").
+6.create EndPoints for the data of holding and position by localhost:3002/addPositions,addHoldings.
+7.replace that data  import of "./data/data" with the  that API in holdings component. 
+8.getting data from database to  dashboard using axios where is should be inatalled at dashboard.
+9.start backend with npm start.
+10.when database set is done for end-APIs and still its giving error means its cors and bodyparser isnot setedup.
+11.set the positions and holldings as softcode by UseEffect.
+12.crud operations simple adding new order by newOrder and then can update and delete this.
+13.work with orders.
+14.Authentication of user.login
+15.https://www.freecodecamp.org/news/how-to-secure-your-mern-stack-application/
+16.plotting graphs and charts. with reactchartjs-2." npm install --save chart.js react-chartjs-2"
+17. more examples then take code of verticalChart and paste it in dashboard componenats and and use it in holdings .
+18.same as doughnut for watchList.
+19.Get Live stock market data. but its paid
+20.NSE data,Upstox for live marketing,marketstack,finnhub stock,aplphavantage.  //it can be challange that we cant work with live data.
+21.testigng the data. 
+22.frontend=>src=>test=>hero.test.js,import packages for the testing
+23.run by npm test in cd frontend/zerodha.
+24.deployment of the project.
+
+
